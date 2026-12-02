@@ -27,3 +27,8 @@
 ## 🐍 Contribution Activity
 
 ![Snake animation](https://raw.githubusercontent.com/vaixxav/vaixxav/output/github-snake-dark.svg)
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vaixxav/vaixxav/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
